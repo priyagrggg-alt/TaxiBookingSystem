@@ -21,7 +21,7 @@ customers, drivers and an admin. The data is saved in a MySQL database.
 Make sure MySQL is running, then:
 
 ```bash
-pip install -r requirements.txt
+py -m pip install -r requirements.txt
 python main.py
 ```
 
