@@ -1,0 +1,40 @@
+Taxi Booking System - automated test run
+Date: 2026-12-08 23:15
+MySQL: mysql  Ver 26.10.0 for macos27.2 on arm64 (Homebrew)
+Python: Python 3.14.10
+Command: python -m unittest -v test_taxi_system
+
+test_admin_can_add_driver (test_taxi_system.TaxiSystemTests.test_admin_can_add_driver) ... ok
+test_assign_driver (test_taxi_system.TaxiSystemTests.test_assign_driver) ... ok
+test_assignment_records_admin_and_time (test_taxi_system.TaxiSystemTests.test_assignment_records_admin_and_time) ... ok
+test_available_drivers_list (test_taxi_system.TaxiSystemTests.test_available_drivers_list) ... ok
+test_book_trip (test_taxi_system.TaxiSystemTests.test_book_trip) ... ok
+test_book_trip_bad_input (test_taxi_system.TaxiSystemTests.test_book_trip_bad_input) ... ok
+test_book_trip_in_the_past (test_taxi_system.TaxiSystemTests.test_book_trip_in_the_past) ... ok
+test_cancel_booking (test_taxi_system.TaxiSystemTests.test_cancel_booking) ... ok
+test_cannot_assign_to_cancelled_booking (test_taxi_system.TaxiSystemTests.test_cannot_assign_to_cancelled_booking) ... ok
+test_cannot_touch_someone_elses_booking (test_taxi_system.TaxiSystemTests.test_cannot_touch_someone_elses_booking) ... ok
+test_customer_address_stored_in_customers_table (test_taxi_system.TaxiSystemTests.test_customer_address_stored_in_customers_table) ... ok
+test_data_is_saved_between_runs (test_taxi_system.TaxiSystemTests.test_data_is_saved_between_runs) ... ok
+test_details_is_polymorphic (test_taxi_system.TaxiSystemTests.test_details_is_polymorphic) ... ok
+test_driver_cannot_have_overlapping_trips (test_taxi_system.TaxiSystemTests.test_driver_cannot_have_overlapping_trips) ... ok
+test_driver_completes_trip (test_taxi_system.TaxiSystemTests.test_driver_completes_trip) ... ok
+test_driver_details_stored_in_drivers_table (test_taxi_system.TaxiSystemTests.test_driver_details_stored_in_drivers_table) ... ok
+test_duplicate_licence_or_vehicle_rejected (test_taxi_system.TaxiSystemTests.test_duplicate_licence_or_vehicle_rejected) ... ok
+test_failed_registration_saves_nothing (test_taxi_system.TaxiSystemTests.test_failed_registration_saves_nothing) ... ok
+test_login_all_roles (test_taxi_system.TaxiSystemTests.test_login_all_roles) ... ok
+test_login_wrong_password (test_taxi_system.TaxiSystemTests.test_login_wrong_password) ... ok
+test_only_admin_can_assign (test_taxi_system.TaxiSystemTests.test_only_admin_can_assign) ... ok
+test_password_is_not_stored_in_plain_text (test_taxi_system.TaxiSystemTests.test_password_is_not_stored_in_plain_text) ... ok
+test_reassigning_replaces_the_driver (test_taxi_system.TaxiSystemTests.test_reassigning_replaces_the_driver) ... ok
+test_register_customer (test_taxi_system.TaxiSystemTests.test_register_customer) ... ok
+test_register_duplicate_username (test_taxi_system.TaxiSystemTests.test_register_duplicate_username) ... ok
+test_register_invalid_details (test_taxi_system.TaxiSystemTests.test_register_invalid_details) ... ok
+test_trips_back_to_back_are_allowed (test_taxi_system.TaxiSystemTests.test_trips_back_to_back_are_allowed) ... ok
+test_update_booking (test_taxi_system.TaxiSystemTests.test_update_booking) ... ok
+test_update_that_causes_clash_removes_driver (test_taxi_system.TaxiSystemTests.test_update_that_causes_clash_removes_driver) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 0.338s
+
+OK
