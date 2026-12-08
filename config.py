@@ -3,7 +3,7 @@
 DB_HOST = "localhost"
 DB_PORT = 3306
 DB_USER = "root"
-DB_PASSWORD = ""
+DB_PASSWORD = "12345678910"
 DB_NAME = "taxi_booking"
 
 # Every trip is taken to last 60 minutes when checking if a driver is free
